@@ -18,7 +18,7 @@
 
 ## ****************Azul**************** :large_blue_circle: :  
   - #### Mejoras:
-      - Enhancement
+      - Enhancement: Mejoras a algo que ya se puede hacer. 
       - Optimization
 
 ## ****************Amarillo**************** :construction: :  
@@ -28,7 +28,7 @@
 
 ## ****************Verde**************** :white_check_mark: :  
   - #### Nuevo requerimiento:
-      - Feature
+      - Feature: Cosas que no se pueden hacer.
 
 ## ****************Blanco**************** :ghost: :  
   - #### Detenidos:
